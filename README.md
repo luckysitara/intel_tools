@@ -1,1 +1,1039 @@
-# intel_tools
+
+# Intel and Forensics tools
+
+- [OSINT Bay](https://osintbay.com/)
+- [Myth.rip](https://myth.rip/)
+- [Cylect](https://cylect.io/)
+- [OSINT Industries](https://app.osint.industries/)
+- [IntelTechniques tools](https://inteltechniques.com/tools/index.html)
+- [OSINT Combine tools](https://www.osintcombine.com/tools)
+- [IntelX tools](https://intelx.io/tools)
+- [OSINT for finding people](https://docs.google.com/spreadsheets/d/1JxBbMt4JvGr--G0Pkl3jP9VDTBunR2uD3_faZXDvhxc/)
+- [OSINT Techniques list of toolkits](https://www.osinttechniques.com/osint-tools.html)
+- [Bellingcat Toolkit](https://bellingcat.gitbook.io/toolkit)
+- [Deprecated Bellingcat Toolkit](https://docs.google.com/spreadsheets/d/18rtqh8EG2q1xBo2cLNyhIDuK9jrPGwYr9DI2UncoqJQ/edit)
+- [UK OSINT](https://www.uk-osint.net/favorites.html)
+- [OnePlus OSINT toolkit](https://one-plus.github.io/access.html)
+- [EU Disinfolab toolkit](https://www.disinfo.eu/resources/tools-to-monitor-disinformation)
+- [GOOSINT](https://goosint.com/)
+- [cipher387](https://cipher387.github.io/)
+- [MetaOSINT](https://metaosint.github.io/)
+- [Ultimate OSINT collection](https://start.me/p/DPYPMz/the-ultimate-osint-collection)
+- [Nixintel's OSINT resource list](https://start.me/p/rx6Qj8/nixintel-s-osint-resource-list)
+- [Cyber Detective collection](https://github.com/cipher387/osint_stuff_tool_collection)
+- [OSINT Framework](https://osintframework.com/)
+- [GCHQ Cyberchef](https://gchq.github.io/CyberChef/)
+- [Open Measures Timeline](https://public.openmeasures.io/timeline)
+- [Open Measures Search](https://public.openmeasures.io/search)
+- [Open Measures Link Counter](https://public.openmeasures.io/links)
+- [Open Measures Activity](https://public.openmeasures.io/activity)
+- [Advanced search tools](https://start.me/p/nRADzL/advanced-search-tools)
+- [Stu's OSINT and CTI bookmarks](https://start.me/p/X25Amj/stu-s-osint-cti-bookmarks)
+- [Analyst Research Tools](https://analystresearchtools.com/)
+- [ShelockEye](https://sherlockeye.io/)
+- [My OSINT Training tools](https://tools.myosint.training/)
+- [Geojournalism tools](https://geojournalism.org/tracks/type/tools/)
+- [Usersearch.ai](https://usersearch.ai/)
+- [Information Laundromat](https://informationlaundromat.com/)
+- [Vidgrid](https://vidgrid.tk.gg/)
+- [Mention](https://mention.com/en/)
+- [Feedly](https://feedly.com/)
+- [TRAC chatter](https://trackingterrorism.org/chatter/)
+- [TRAC research](https://trackingterrorism.org/research/)
+- [TRAC incidents](https://trackingterrorism.org/incidents/)
+- [Skylens](https://app.skylens.io/)
+- [Cyber Detective cheatsheets](https://github.com/cipher387/cheatsheets)
+- [Online investigator's checklist](https://www.toddington.com/wp-content/uploads/TII_Online-Investigators-Checklist_v3-3.pdf)
+- [Dorks collection list](https://github.com/cipher387/Dorks-collections-list)
+- [Lesser Known platforms](https://www.osinttechniques.com/lesser-known-platforms.html)
+- [SOWEL](https://sowel.soxoj.com/about)
+- [Cyber Detective Newsletter #5](https://cybdetective.substack.com/p/5-2024-darknet-research-resources)
+- [OSINT Dojo diagrams](https://www.osintdojo.com/diagrams/main)
+- [Advanced Search cheatsheet](https://www.toddington.com/wp-content/uploads/3TII-Advanced_Search_Cheat_Sheet_v4.pdf)
+- [Online Research Framework](https://www.toddington.com/wp-content/uploads/2TII_Online-Research-Framework_v3-1.pdf)
+- [Sector035 articles](https://sector035.nl/articles)
+- [Cyber Detective Substack](https://cybdetective.substack.com/)
+- [nixintel](https://nixintel.info/)
+- [OSINTracker](https://www.osintracker.com/)
+- [Datarade](https://datarade.ai/)
+- [Exploring ADINT](https://adint.cs.washington.edu/ADINT.pdf)
+- [ZoomEye](https://www.zoomeye.hk/)
+- [Network identification](https://en.wikipedia.org/wiki/Forensic_identification#Networks)
+- [OSINT Combine dark web searching](https://www.osintcombine.com/post/dark-web-searching)
+- [Tor proxy](https://www.4everproxy.com/tor-proxy)
+- [Diving deep into the dark web](https://www.youtube.com/watch?v=ywUxkvCK96w)
+- [Leaks and breaches for OSINT](https://osintteam.blog/leaks-and-breaches-for-osint-a7e3eb6bb56f)
+- [GrayHatWarfare](https://buckets.grayhatwarfare.com/)
+- [Have I been sold](https://haveibeensold.app/)
+- [LeakIX](https://leakix.net/)
+- [IntelX](https://intelx.io/?s=)
+- [HIBP](https://haveibeenpwned.com/)
+- [XposedOrNot](https://xposedornot.com/)
+- [LeakPeek](https://leakpeek.com/)
+- [Proxynova Comb](https://www.proxynova.com/tools/comb)
+- [BreachDirectory](https://breachdirectory.org/)
+- [Spytox](https://www.spytox.com/email-search/)
+- [exposed.lol](https://exposed.lol/)
+- [Dehashed](https://dehashed.com/)
+- [Zero Trust SE](https://github.com/MiyakoYakota/search.0t.rocks)
+- [LinkedIn breach](https://archive.org/details/LIUsers.7z)
+- [Snapchat breach](https://archive.org/details/SnapChat.7z)
+- HaveIBeenZuckered
+- [breach.txt](https://gist.github.com/fawazahmed0/79764af8a026a9a5b380728e67f786d4)
+- [Gab breach](https://ddosecrets.com/wiki/GabLeaks)
+- [Search Gab leaks](https://search.ddosecrets.com/data/gab/)
+- [Dumps monitor](https://psbdmp.ws/)
+- [Pastebin](pastebin.com)
+- Google Dork: `"what you're looking for" site:pastebin.com`
+- [WayBack Machine pastes search](https://web.archive.org/pastebin.com/search/keyword)
+- [Pastebin and its incidental OSINT](https://www.secjuice.com/pastebin-incidental-osint/)
+- [Find Combolists on Telegram](https://www.troyhunt.com/telegram-combolists-and-361m-email-addresses/)
+- [Distributed Denial of Secrets](https://ddosecrets.com)
+- [Search DDoS](https://search.ddosecrets.com/data/)
+- [DiscordLeaks](https://discordleaks.unicornriot.ninja/)
+- [Dedigger](https://www.dedigger.com/)
+- [Google Drive search](https://www.gdrivesearch.com/)
+- [xeuledoc](https://github.com/Malfrats/xeuledoc)
+- [Qwant](https://www.qwant.com/)
+- [Yandex](https://yandex.com/)
+- [Google](https://www.google.com/)
+- [Bing](https://www.bing.com/)
+- Yahoo
+- [Baidu](https://www.baidu.com/)
+- [Naver](https://www.naver.com/)
+- [Whoogle Search](https://search.mint.lgbt/)
+- [SearXNG API](https://tkmatrix.github.io/searxng/dev/search_api.html)
+- [IACA Dark Web](https://iaca-darkweb-tools.com/)
+- [DuckDuckGo](https://duckduckgo.com/)
+- [GHDB](https://www.exploit-db.com/google-hacking-database)
+- [Useful search operators](https://www.youtube.com/watch?v=cEBkvm0-rg0)
+- [Steam: Gaming Intelligence](https://www.youtube.com/watch?v=olLqkdfVdAM)
+- [SteamID.uk](https://steamid.uk/)
+- [steamapis.com](https://steamapis.com/docs)
+- [Steam Web API documentation](https://steamcommunity.com/dev)
+- [PSNProfiles](https://psnprofiles.com/)
+- [Wayback Machine](https://archive.org/web/)
+- [Wayback CDX Server API](https://github.com/internetarchive/wayback/blob/master/wayback-cdx-server/README.md)
+- [Archive.is](archive.is)
+- [Quick Archive.org viewer](https://cybdetective.com/webarchiveviewer/)
+- [Common Crawl](https://commoncrawl.org/overview)
+- [I Know What You Download](https://iknowwhatyoudownload.com/en/peer/)
+- [ExoneraTor](https://metrics.torproject.org/exonerator.html)
+- [ThatsThem reverse IP lookup](https://thatsthem.com/reverse-ip-lookup)
+- [IPinfo](https://ipinfo.io/)
+- [Lissy93's Webcheck](https://web-check.xyz/)
+- [Built With](https://builtwith.com)
+- [Domain Interrogation](https://www.nmmapper.com/)
+- [Search domain owner](https://www.domainiq.com/)
+- [urlDNA](https://urldna.io/)
+- [Big Domain Data](https://www.bigdomaindata.com/)
+- [Traffic analysis](https://en.wikipedia.org/wiki/Traffic_analysis)
+- [Data exhaust](https://en.wikipedia.org/wiki/Data_exhaust)
+- [Adverse media search tool](https://www.no-nonsense-intel.com/adverse-media-search-tool)
+- [OCCRP Aleph](https://aleph.occrp.org/)
+- [OCCRP ID](https://id.occrp.org/)
+- [192.com](https://www.192.com/)
+- [Companies House](https://find-and-update.company-information.service.gov.uk/)
+- [Disqualified company directors](https://www.gov.uk/search-the-register-of-disqualified-company-directors)
+- [Charity register](https://www.gov.uk/find-charity-information)
+- [LeakPeek UK Search](https://leakpeek.com/uksearch)
+- [Ancestry.com Search](https://www.ancestry.com/search/)
+- [FreeBMD](https://www.freebmd.org.uk/cgi/search.pl)
+- [Bankruptcy and insolvency register](https://www.gov.uk/search-bankruptcy-insolvency-register)
+- [Patent search](https://www.gov.uk/search-for-patent)
+- [Data.gov.uk](https://dataportals.org/portal/data_gov_uk)
+- [Reverse Planning Permission](https://reversepp.com/)
+- [Data Mill North](https://datamillnorth.org/)
+- [Check a driving license](https://www.viewdrivingrecord.service.gov.uk/driving-record/validate)
+- [Search Land Registry using marker on the map](https://search-property-information.service.gov.uk/search/map-search/find-by-map)
+- [Search Land Registry by postcode](https://search-property-information.service.gov.uk/)
+- [Search Land Registry by street and town](https://search-property-information.service.gov.uk/search/search-by-address)
+- [Patent decisions](https://www.gov.uk/search-patent-decisions)
+- [Probate records](https://www.gov.uk/search-will-probate)
+- [Register of planning decisions](https://www.gov.uk/search-register-planning-decisions)
+- [Using the UK planning system for OSINT](https://nixintel.info/osint-tools/using-the-uk-planning-system-for-osint/)
+- [Online Newspapers](https://onlinenewspapers.com/index.shtml)
+- [Newspaper Map](https://newspapermap.com/)
+- [Paperboy](https://thepaperboy.com/)
+- [Global Terrorism Database](https://www.start.umd.edu/gtd/)
+- [Global Protest Tracker](https://carnegieendowment.org/publications/interactive/protest-tracker)
+- [Global Terrorism Index](https://www.visionofhumanity.org/maps/global-terrorism-index/)
+- [South Asia Terrorism Portal](https://www.satp.org/)
+- [Yale University protest library](https://guides.library.yale.edu/c.php)
+- [Global Organised Crime Index](https://ocindex.net/)
+- [Armed Conflict Database](https://acleddata.com/)
+- [Israel-Palestine Live Map](https://israelpalestine.liveuamap.com/)
+- [Centre for Strategic and International Studies](https://www.csis.org/)
+- [Insight Crime](https://insightcrime.org/countries/)
+- [CIA World Factbook](https://www.cia.gov/the-world-factbook/)
+- [Investgative Research Database](https://id.occrp.org/databases)
+- [Open Corporates](https://opencorporates.com)
+- [Offshore Leaks](https://offshoreleaks.icij.org)
+- [Open Ownership Database](https://register.openownership.org)
+- [LexisNexis](https://sso.tracesmart.co.uk/login/rms)
+- [SearchSystems](https://publicrecords.searchsystems.net/)
+- [192.com](https://www.192.com/)
+- [The Gazette](https://www.thegazette.co.uk/all-notices)
+- [Protect UK](https://www.protectuk.police.uk/news)
+- [Merseyside Police](https://www.merseyside.police.uk/news/merseyside/news/)
+- [Greater Manchester Police](https://www.gmp.police.uk/news/greater-manchester/news/)
+- [West Midlands Police](https://www.west-midlands.police.uk/news/)
+- [Thames Valley Police](https://www.thamesvalley.police.uk/news/thames-valley/news/)
+- [South East CT police](https://www.counterterrorism.police.uk/southeast/)
+- [North East CT police](https://www.counterterrorism.police.uk/northeast/)
+- [United States Secret Service](https://www.secretservice.gov/)
+- [Intelligence Service of the Netherlands](https://english.aivd.nl/)
+- [Israel National Security Council](https://www.gov.il/he/departments/national-security-council/govil-landing-page)
+- [Israel Security Reports](https://www.shabak.gov.il/reports/)
+- [Israel Terrorism Portal](https://www.shabak.gov.il/terror/)
+- [CIA FOIA Request](https://www.cia.gov/readingroom/foia_request)
+- [Swedish Counterespionage](https://www.sakerhetspolisen.se/verksamheten/kontraspionage.html)
+- [Checkatrade](https://www.checkatrade.com/)
+- [Yell](https://www.yell.com/)
+- [GMC medical register](https://www.gmc-uk.org/registration-and-licensing/the-medical-register#searchTheRegister)
+- [Debrett's Peerage](https://www.google.co.uk/books/edition/Debrett_s_Peerage_and_Baronetage_2019)
+- [Peerage News](https://groups.google.com/g/peerage-news/)
+- [The Peerage](http://www.thepeerage.com/index.htm)
+- [Defining threat model](https://www.ivpn.net/privacy-guides/will-a-vpn-protect-me/)
+- [Privacy & Anonymity](https://www.ivpn.net/privacy-guides/an-introduction-to-privacy-anonymity/)
+- [Hitchhiker's guide to online anonymity](https://anonymousplanet.org/)
+- [PrivacyTools.io](https://www.privacytools.io/)
+- [TOSDR](https://tosdr.org/en/frontpage)
+- [PrivacyGuides.org](https://www.privacyguides.org/en/)
+- [Physical locations of internet servers](https://www.ivpn.net/privacy-guides/how-to-verify-physical-locations-of-internet-servers/)
+- [Advanced privacy and anonymity](https://www.ivpn.net/privacy-guides/advanced-privacy-and-anonymity-part-1/)
+- [MAC address privacy](https://www.ivpn.net/privacy-guides/mac-address-privacy/)
+- [OPSEC and compartmentalisation](https://www.ivpn.net/privacy-guides/online-privacy-through-opsec-and-compartmentalization-part-1/)
+- [Adversaries and Anonymity Systems](https://www.ivpn.net/privacy-guides/adversaries-and-anonymity-systems-the-basics/)
+- [Applying risk management to privacy](https://www.ivpn.net/privacy-guides/applying-risk-management-to-privacy/)
+- [lissy93/awesome-privacy](https://github.com/Lissy93/awesome-privacy)
+- [VPN leak testing](https://www.ivpn.net/privacy-guides/how-to-perform-a-vpn-leak-test/)
+- [Tor + VPN](https://www.ivpn.net/privacy-guides/why-use-tor-with-a-vpn-service/)
+- [ISP NetFlow surveillance](https://www.ivpn.net/privacy-guides/isp-netflow-surveillance-and-vpn/)
+- [Questions to ask VPN provider](https://www.ivpn.net/privacy-guides/18-questions-to-ask-your-vpn-service-provider/)
+- [dVPNs vs centralised VPNS](https://www.ivpn.net/privacy-guides/comparing-dvpns-centralized-vpns-privacy-protection/)
+- [VPN vs Tor](https://www.ivpn.net/privacy-guides/vpn-vs-tor/)
+- [Blacklight](https://themarkup.org/blacklight)
+- [Fictional accounts](https://www.osinttechniques.com/fictional-accounts.html)
+- [Honeypot](https://en.wikipedia.org/wiki/Honeypot_(computing))
+- [Canary trap](https://en.wikipedia.org/wiki/Canary_trap)
+- [CanaryTokens](https://canarytokens.org/generate)
+- [Germany diplomatic list](https://upload.wikimedia.org/wikipedia/commons/f/fb/Liste_der_diplomatischen_Vertretungen_und_anderer_Vertretungen_in_der_Bundesrepublik_Deutschland.pdf)
+- [Austria diplomatic list](https://www.bmeia.gv.at/en/embassies-consulates/search-for-foreign-representations-in-austria)
+- [Ireland diplomatic list](https://www.ireland.ie/en/dfa/embassies-in-ireland/)
+- [Netherlands diplomatic list](https://www.government.nl/topics/embassies-consulates-and-other-representations/overview-countries-and-regions/)
+- [London diplomatic list](https://www.gov.uk/government/publications/foreign-embassies-in-the-uk)
+- [How to spot a spook](https://www.cia.gov/readingroom/docs/CIA-RDP78-04722A000300030018-3.pdf)
+- [Denmark diplomatic list](https://um.dk/en/about-us/the-protocol-department/the-copenhagen-diplomatic-list)
+- [HEGO wiki](https://wiki.hego.tech/)
+- [Cyber Security Wiki](https://cyber-security.wiki/)
+- https://book.hacktricks.xyz/
+- https://www.mywot.com/
+- https://www.spamcop.net/
+- https://securitytrails.com/
+- https://www.fortiguard.com/webfilter
+- https://fraudguard.io/
+- https://botscout.com/api.htm
+- https://www.nmmapper.com/
+- https://www.nmmapper.com/sys/wpscan/wordpress-scanner/online/
+- [deepdarkCTI](https://github.com/fastfire/deepdarkCTI/tree/main)
+- [Greynoise](https://viz.greynoise.io/)
+- [Netcraft Cybercrime trends](https://trends.netcraft.com/cybercrime)
+- https://www.projecthoneypot.org/
+- [sublime-rules](https://github.com/sublime-security/sublime-rules)
+- [Windows Event Logs](https://github.com/Truvis/CheatSheets/blob/master/WindowsEventLogs.md)
+- [msticpy](https://github.com/microsoft/msticpy)
+- [AlienVault](https://otx.alienvault.com/)
+- [Windows Hunting](https://github.com/beahunt3r/Windows-Hunting/tree/master)
+- [StrangerealIntel/CyberThreatIntel](https://github.com/StrangerealIntel/CyberThreatIntel)
+- [MITRE CAR](https://car.mitre.org/)
+- [SandBlast Analysis](https://threatpoint.checkpoint.com/ThreatPortal/emulation)
+- [URLVoid](https://www.urlvoid.com/)
+- [Maldatabase](https://maldatabase.com/)
+- [Yara rules](https://github.com/Yara-Rules/rules)
+- [Malpedia](https://malpedia.caad.fkie.fraunhofer.de/)
+- [Polyswarm](https://polyswarm.network/)
+- vx-underground
+- [Autonomous Threat Sweeper](https://github.com/Securonix/AutonomousThreatSweeper)
+- [Awesome Yara](https://github.com/InQuest/awesome-yara)
+- [Awesome Cybersecurity Handbook: forensics](https://github.com/0xsyr0/Awesome-Cybersecurity-Handbooks/blob/main/handbooks/11_forensics.md)
+- [Malware Hash Registry](https://hash.cymru.com/)
+- [Persistence Sniper](https://github.com/last-byte/PersistenceSniper)
+- [URLscan](https://urlscan.io/)
+- [VirusTotal](https://www.virustotal.com/gui/home/search)
+- [Joe Sandbox](https://www.joesandbox.com/)
+- [Any.RUN](https://app.any.run/)
+- [Hybrid Analysis](https://www.hybrid-analysis.com/)
+- [AntiScan.me](https://antiscan.me/)
+- [Website Malware Scanner](https://www.webinspector.com/website-malware-scanner/)
+- [pan-unit42/iocs](https://github.com/pan-unit42/iocs)
+- [APT_Digital_Weapon](https://github.com/RedDrip7/APT_Digital_Weapon)
+- [mandiant/iocs](https://github.com/mandiant/iocs)
+- [citizenlab/malware-indicators](https://github.com/citizenlab/malware-indicators)
+- [eset/malware-ioc](https://github.com/eset/malware-ioc)
+- [signature-base/iocs](https://github.com/Neo23x0/signature-base/tree/master/iocs)
+- [EternalLiberty.csv](https://github.com/StrangerealIntel/EternalLiberty/blob/main/EternalLiberty.csv)
+- [Ransom.wiki](https://ransom.wiki/)
+- [DarkTracer](https://drive.google.com/file/d/1MI8Z2tBhmqQ5X8Wf_ozv3dVjz5sJOs-3/view)
+- [NCSC](https://www.ncsc.gov.uk/search)
+- [CISA Official Alerts](https://www.cisa.gov/stopransomware/official-alerts-statements-cisa)
+- [FBI Official Alerts](https://www.cisa.gov/stopransomware/official-alerts-statements-fbi)
+- [ransomwatch](https://github.com/joshhighet/ransomwatch)
+- [vx-underground APT](https://www.vx-underground.org/samples/Families/APT/)
+- [MITRE ATT&CK](https://attack.mitre.org/)
+- [Crowdstrike Threat Landscape: APTs and Adversary Groups](https://www.crowdstrike.com/adversaries/)
+- [Cyber Threat Group Profiles](https://www.secureworks.com/research/threat-profiles)
+- [BushidoUK/Exploring-APT-campaigns](https://github.com/BushidoUK/Exploring-APT-campaigns)
+- [Russia's Cyber Operations Groups](https://xorl.wordpress.com/2021/04/16/russias-cyber-operations-groups/)
+- [APT_CyberCriminal_Campaign_Collections](https://github.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections)
+- [Threat Group Cards](https://www.dropbox.com/s/ds0ra0c8odwsv3m/Threat%20Group%20Cards.pdf)
+- [Iran Cyber Operations Groups](https://xorl.wordpress.com/2021/05/06/iran-cyber-operations-groups/)
+- [Legal Documents of Interest to CTI analysts](https://docs.google.com/spreadsheets/d/12iZfDkc-DtVNXV5ZoOiKKZuNGcsb3yQ0V3DNBQIalSo/htmlview)
+- [APTmap](https://andreacristaldi.github.io/APTmap/)
+- [APTnotes](https://github.com/aptnotes/data)
+- [APTnotes OG](https://github.com/kbandla/APTnotes)
+- [APT groups and operations](https://docs.google.com/spreadsheets/d/1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU/edit)
+- [Russian APT Ecosystem Map](https://apt-ecosystem.com/russia/map/)
+- [APTmap 2](https://aptmap.netlify.app/)
+- [Cyber Operations Tracker](https://www.cfr.org/cyber-operations/)
+- [sapphirex00/Threat-Hunting](https://github.com/sapphirex00/Threat-Hunting)
+- [Targeted cyberattacks logbook](https://apt.securelist.com/)
+- [Unit 42 Playbook Viewer](https://pan-unit42.github.io/playbook_viewer/)
+- [SecurityTrails](https://securitytrails.com/)
+- [host.io](https://host.io/)
+- [Dorky](https://dork.bugbountyhunting.com/)
+- [Netcraft site report](https://sitereport.netcraft.com/)
+- [Abuse.ch platforms](https://abuse.ch/#platforms)
+- [Onyphe Cyber Defense Search Engine](https://www.onyphe.io/)
+- [ScanFactory India](https://in.scanfactory.io/intelligence.html)
+- [DNSlytics](https://dnslytics.com/)
+- [dnstwister](https://dnstwister.report/)
+- [DNS repo](https://dnsrepo.noc.org/)
+- [DNS history](http://dnshistory.org/)
+- [analyzeID](https://analyzeid.com/)
+- [Website Information Tool](https://www.wmtips.com/tools/info/)
+- [Subdomain Finder](https://subdomainfinder.c99.nl/)
+- [BGP tools](https://bgp.tools/)
+- [GHDB](https://www.exploit-db.com/google-hacking-database)
+- [Shodan](https://www.shodan.io/)
+- [CentralOps](https://centralops.net/co/)
+- Infosniper https://infosniper.net/
+- Hurricane Electric BGP Toolkit https://bgp.he.net/
+- IntelX https://intelx.io/
+- DNS dumpster https://dnsdumpster.com/
+- Traceroute NG https://www.solarwinds.com/free-tools/traceroute-ng
+- PublicWWW https://publicwww.com/
+- URL fuzzer https://pentest-tools.com/website-vulnerability-scanning/discover-hidden-directories-and-files
+- Wappalyzer https://www.wappalyzer.com/
+- Broadband Search Network Tools https://www.broadbandsearch.net/network-tools
+- OST Map https://intezer.com/ost-map/
+- CAPEC https://capec.mitre.org/index.html
+- PwnWiki http://pwnwiki.io/#!index.md
+- WebSecurityAcademy https://portswigger.net/web-security/all-materials
+- Portswigger Top 10 https://portswigger.net/research/top-10-web-hacking-techniques
+- WSTG https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/01-Information_Gathering/README
+- CVE search https://cvepremium.circl.lu/
+- Attacker KB https://attackerkb.com/
+- OWASP Top Ten https://owasp.org/www-project-top-ten/
+- Snyk Advisor https://snyk.io/advisor/python
+- HackTricks https://book.hacktricks.xyz/windows-hardening/checklist-windows-privilege-escalation
+- 0day Fans https://0dayfans.com/
+- CX security exploit db https://cxsecurity.com/exploit
+- Kitploit Exploit Collector https://exploit.kitploit.com/
+- Exploit DB https://www.exploit-db.com/
+- Exploit Notes https://exploit-notes.hdks.org/
+- eXploit https://exploit.ph/
+- In the wild feed https://inthewild.io/feed
+- Hitcon Zero day https://zeroday.hitcon.org/vulnerability
+- Rapid7 vuln db https://www.rapid7.com/db/
+- Seebug https://www.seebug.org/
+- Sploitus https://sploitus.com/
+- VulDB https://vuldb.com/
+- Vulnerability Lab https://www.vulnerability-lab.com/
+- Vulmon https://vulmon.com/
+- 0day in the wild https://docs.google.com/spreadsheets/d/1lkNJ0uQwbeC1ZTRrxdtuPLCIl7mlUreoKfSIgajnSyY/view
+- OpenCVE https://www.opencve.io/cve
+- Exploit Alert https://www.exploitalert.com/
+- LOLBAS https://lolbas-project.github.io/
+- GTFObins https://gtfobins.github.io/
+- MalAPI https://malapi.io/
+- CVE https://www.cve.org/
+- CWE https://cwe.mitre.org/index.html
+- CERT Vuln Notes https://www.kb.cert.org/vuls/
+- NVD https://nvd.nist.gov/
+- Cloud Vuln DB https://www.cloudvulndb.org/
+- CISA Known Exploited vulns https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+- Snyk vuln db https://security.snyk.io/
+- [AI Risk Database](https://airisk.io/)
+- [MITRE ATLAS](https://atlas.mitre.org/)
+- [DEFASTRA](https://docs.defastra.com/docs/fraud-prevention-introduction)
+- [Cashapp QR codes](https://hatless1der.com/osint-quick-tips-that-cashapp-qr-code-on-the-web-might-actually-be-hiding-a-profile-photo/)
+- [Arkham Intelligence](https://www.arkhamintelligence.com/)
+- [Bitcoin Who's Who](https://www.bitcoinwhoswho.com/)
+- [Blockchain analytics](https://www.breadcrumbs.app/)
+- [Ward Analytics](https://wardgraph.com/)
+- [OpenSanctions](https://www.opensanctions.org/)
+- CarNet.AI https://carnet.ai/
+- CarModel Toolpie https://carmodel.toolpie.com/
+- UK VIN info https://uk.vin-info.com/
+- How many left https://www.howmanyleft.co.uk/
+- Rate Driver https://rate-driver.co.uk/
+- Bad Driver https://baddrivers.uk/
+- Partial number plate search https://www.partialnumberplate.co.uk/
+- Plates mania https://platesmania.com/uk/search
+- Vehicle Enquiry Service https://vehicleenquiry.service.gov.uk/
+- UK vehicle OSINT (cqcore) https://www.cqcore.uk/uk-vehicle-osint/
+- UK motor vehicle related sites https://www.uk-osint.net/motorvehicle.html
+- Vehicle OSINT collection https://github.com/TheBurnsy/Vehicle-OSINT-Collection
+- r/redteamsec vehicle OSINT collection https://www.reddit.com/r/redteamsec/comments/yzset2/vehicle_osint_collection/
+- SkopeNow vehicle OSINT tips and techniques https://www.skopenow.com/resource-center/vehicle-based-osint-investigations-tips-techniques
+- Full Car Checks UK https://fullcarchecks.co.uk/freecheck/
+- CarCheck.co.uk https://www.carcheck.co.uk/
+- [Product identification](https://en.wikipedia.org/wiki/Forensic_identification#Product_identification)
+- [ODIN WEG](https://odin.tradoc.army.mil/WEG)
+- [Open source munitions portal](https://osmp.ngo/)
+- Firearms Guide https://firearmsguide.com/index.php
+- Canadian Firearms Data & Analytics https://www.armalytics.ca/
+- Modern Firearms https://modernfirearms.net/
+- Introductory guide to small arms https://www.smallarmssurvey.org/resource/introductory-guide-identification-small-arms-light-weapons-and-associated-ammunition
+- Bulletpicker.com https://www.bulletpicker.com/_ord.html
+- RiotID https://riotid.com/
+- Ordnance.info https://ordnance.info/
+- CAT UXO https://cat-uxo.com/
+- [Thingiverse](https://www.thingiverse.com/)
+- [Dotspotter](https://www.forensicdots.de/)
+- [Open ENF](https://github.com/openenf/openenf)
+- [robert/enf-matching](https://github.com/robert/enf-matching)
+- [coroe/enf-matching](https://github.com/CoRoe/enf-matching)
+- [ENF fingerprinting tool](https://github.com/GalenReich/enf_fingerprinting_tool)
+- [bellingcat/open-questions on ENF](https://github.com/bellingcat/open-questions/tree/main/electrical-network-frequency-analysis)
+- [Audio forensics](https://en.wikipedia.org/wiki/Audio_forensics)
+- [Acoustic fingerprinting](https://en.wikipedia.org/wiki/Acoustic_fingerprint)
+- [Acoustic signature](https://en.wikipedia.org/wiki/Acoustic_signature)
+- [Audio enhancement](https://en.wikipedia.org/wiki/Forensic_audio_enhancement)
+- [Segment Anything](https://segment-anything.com/demo)
+- [Depix](https://github.com/spipm/Depix)
+- [Extract Hidden Text from Face Down Paper](https://www.youtube.com/watch?v=ljiRh-nOP1Y)
+- Online Image Enlarger https://www.imageenlarger.com/
+- Image Upscaler https://imageupscaler.com/
+- Cleanup.pictures https://cleanup.pictures/
+- MyHeritage photo enhancer https://www.myheritage.com/photo-enhancer
+- Mapillary https://www.mapillary.com/app/
+- Geograph Britain https://www.geograph.org.uk/
+- OSM Finder https://osm-finder.netlify.app/
+- Online protractor https://www.ginifab.com/feeds/angle_measurement/
+- Online ruler https://www.ginifab.com/feeds/cm_to_inch/virtual_ruler_on_your_image.html
+- Ukastle http://www.ukastle.co.uk/
+- English Street Lights Online http://www.streetlightonline.co.uk/
+- https://geotips.net/europe/
+- Geospy https://geospy.web.app/
+- StreetCLIP https://huggingface.co/geolocal/StreetCLIP
+- Geoestimation https://labs.tib.eu/geoestimation/
+- Forensically https://29a.ch/photo-forensics/#forensic-magnifier
+- Foto Forensics https://fotoforensics.com/
+- EXIF tool https://exiftool.org/
+- EXIF data viewer http://exifdata.com/
+- Metadata2go (works for other files too) https://www.metadata2go.com/
+- Acropalypse https://acropalypse.app/
+- ExtractMetadata.com https://www.extractmetadata.com/
+- Tin Eye Reverse Image Search https://tineye.com
+- Pim Eyes Reverse Image Seach https://pimeyes.com/en
+- Google Lens https://lens.google/
+- Search by Image browser extension https://chromewebstore.google.com/detail/search-by-image/cnojnbdhbhnkbcieeekonklommdnndci
+- Logo Search https://www.namecheap.com/logo-maker/
+- Car Model Recognition https://carnet.ai/
+- [Video forensics](https://en.wikipedia.org/wiki/Forensic_video_analysis)
+- [Digital video fingerprinting](https://en.wikipedia.org/wiki/Digital_video_fingerprinting)
+- [Video content analysis](https://en.wikipedia.org/wiki/Video_content_analysis)
+- London's street trees https://apps.london.gov.uk/street-trees/
+- GBIF Occurrence Map https://www.gbif.org/occurrence/map
+- Pl@ntNet Identify https://identify.plantnet.org/the-plant-list/identify
+- Open Infrastructure Map https://openinframap.org/
+- Open Railway Map https://www.openrailwaymap.org/
+- Open Indoor Map https://app.openindoor.io/
+- Licence plate world map https://www.reddit.com/r/geoguessr/comments/y3xfwi/i_didnt_find_any_licence_plate_world_map_so_i/
+- Toilet Map https://www.toiletmap.org.uk/
+- Speed Camera Map https://www.scdb.info/en/karte/
+- UK local dialects https://www.reddit.com/r/AskUK/comments/127fj7y/whats_a_quirky_or_unique_local_dialect_or_slang/
+- Graffiti reports https://www.fixmystreet.com/reports
+- LDNGraffiti https://ldngraffiti.co.uk/graffiti/writers
+- UK Colocation Dashboard https://cmmid.github.io/colocation_dashboard_cmmid/
+- Population Density Explorer https://populationexplorer.org/
+- [Great Circle Map](https://www.greatcirclemap.com/)
+- [PeakVisor](https://peakvisor.com/panorama.html)
+- [How To Use PeakVisor... for OSINT](https://www.youtube.com/watch?v=pWlukJ0v-pw)
+- [Real-time Lightning Map](https://www.lightningmaps.org/)
+- Suncalc https://www.suncalc.org/
+- Shadowmap https://app.shadowmap.org/
+- ShadowCalculator http://shadowcalculator.eu/
+- ShadeMap https://shademap.app/
+- [ShadowFinderColab Galen Reich / Bellingcat](https://colab.research.google.com/github/GalenReich/ShadowFinder/blob/main/ShadowFinderColab.ipynb)
+- [How to use ShadowFinder](https://www.youtube.com/watch?v=pQIjDPFgdJA)
+- [ShadowHelper SQLPY / Bellingcat](https://sqlpy.itch.io/shadowhelper)
+- [Full screen version of ShadowHelper](https://html.itch.zone/html/10680373/index.html)
+- [Hate Map](https://hatemap.org/)
+- Open Street Maps https://www.openstreetmap.org/
+- Dual Street Map https://www.mapchannels.com/dualmaps7/map.htm
+- Geolocation Tips https://geotips.net/
+- License Plates https://licenseplatemania.com/landenframes/engeland_fr.htm
+- GeoSpy AI https://geospy.ai/
+- SkyDB https://www.skydb.net/ (tall buildings in location)
+- ArcGIS Wayback (ESRI) https://livingatlas.arcgis.com/wayback/
+- Planet Stories https://www.planet.com/stories/
+- Open Aerial Map https://openaerialmap.org/
+- USGS Earth Explorer https://earthexplorer.usgs.gov/
+- Crowd counting tool https://www.mapchecking.com/
+- Hoodmaps https://hoodmaps.com/lisbon-neighborhood-map
+- Area calculator https://www.mapdevelopers.com/area_finder.php
+- Smappen https://www.smappen.com/
+- Overpass Turbo https://overpass-turbo.eu/
+- Google My Maps https://www.google.com/maps/d/
+- Markwhen https://markwhen.com/
+- Geotagging.ai https://geotagging.ai/
+- DataWrapper Locator Map https://www.datawrapper.de/maps/locator-map
+- KML4Earth http://kml4earth.appspot.com/tools.html
+- Travel time map http://data.mashedworld.com/dualmaps/map.htm
+- How to use Google Maps scraper for OSINT https://osintteam.blog/how-to-use-google-maps-scraper-for-osint-9e243ea756b1
+- Google Maps scraper https://github.com/gosom/google-maps-scraper
+- Robust De-anonymization of Large Sparse Datasets https://www.cs.utexas.edu/~shmat/shmat_oak08netflix.pdf
+- Forensic document examination https://en.wikipedia.org/wiki/Questioned_document_examination
+- [Author profiling](https://en.wikipedia.org/wiki/Author_profiling)
+- [Idiolect](https://en.wikipedia.org/wiki/Idiolect)
+- [Sociolect](https://en.wikipedia.org/wiki/Sociolect)
+- [Chronolect](https://en.wikipedia.org/wiki/Chronolect)
+- [Dialect](https://en.wikipedia.org/wiki/Dialect)
+- [Ethnolect](https://en.wikipedia.org/wiki/Ethnolect)
+- [Stylometry](https://en.wikipedia.org/wiki/Stylometry)
+- [Adversarial Stylometry](https://en.wikipedia.org/wiki/Adversarial_stylometry)
+- [Writeprint](https://en.wikipedia.org/wiki/Writeprint)
+- [Writer invariant](https://en.wikipedia.org/wiki/Writer_invariant)
+- https://en.wikipedia.org/wiki/Voice_analysis
+- https://en.wikipedia.org/wiki/Forensic_speechreading
+- https://en.wikipedia.org/wiki/Discourse_analysis
+- https://en.wikipedia.org/wiki/Speaker_recognition
+- https://en.wikipedia.org/wiki/Language_analysis_for_the_determination_of_origin
+- https://en.wikipedia.org/wiki/Native-language_identification
+- https://en.wikipedia.org/wiki/Reality_mining
+- https://en.wikipedia.org/wiki/Pattern-of-life_analysis
+- [The Webcam Network](https://www.the-webcam-network.com/countries/United-Kingdom/a.html)
+- [EarthCam](https://www.earthcam.com/)
+- [The CCTV map](https://cctv.masspirates.org/)
+- [Surveillance under surveillance](https://sunders.uber.space/)
+- [Webcam Taxi](https://www.webcamtaxi.com/en/)
+- [OpenTopia](http://www.opentopia.com/map.php)
+- [Insecam](http://insecam.org/)
+- [TFL JamCams](https://livetrains.co.uk/jamCams/osm/)
+- [Pimeyes](https://pimeyes.com/en)
+- [AmIreal](https://seintpl.github.io/AmIReal/)
+- [Search4faces](https://search4faces.com/en/)
+- [Tiktok avatars database](https://search4faces.com/en/tt00/index.html)
+- [Clubhouse avatars database](https://search4faces.com/en/ch00/index.html)
+- [MxFace](https://mxface.ai/face-comparing)
+- [Facecheck.id](https://facecheck.id/)
+- [BetaFace](https://www.betafaceapi.com/demo.html)
+- [More suggested facial recognition services](https://sowel.soxoj.com/Techniques/SOTL-17.1.+Conduct+Search+By+Face)
+- [Gait analysis](https://en.wikipedia.org/wiki/Gait_analysis)
+- [The World of Wigle](https://www.cqcore.uk/the-world-of-wigle/)
+- [Wigle OSINT Bay entry](https://osintbay.com/tool/wigle)
+- [Tracking all the wifi things](https://www.osintcurio.us/2019/01/15/tracking-all-the-wifi-things/)
+- [US Nuke Agency buys internet backbone data](https://archive.is/XqxqD)
+- Open Measures https://openmeasures.io/solutions/
+- [Predictasearch](https://www.predictasearch.com/)
+- [Kik user lookup](http://kik.me/%3Cusername_goes_here%3E)
+- [KikUsernames.com](https://kikusernames.com/search)
+- [SnapMap](https://map.snapchat.com/)
+- [Snapchat Multi-Viewer](https://www.osintcombine.com/snapchat-multi-viewer)
+- [Awesome Telegram OSINT](https://github.com/ItIsMeCall911/Awesome-Telegram-OSINT)
+- [TGstat](https://tgstat.com/)
+- [Telemetry](https://www.telemetryapp.io/)
+- [XTEA Telegram search](https://xtea.io/ts_en.html)
+- [WBM Telegram](https://web.archive.org/telegram/search/hello)
+- [Teleteg](https://teleteg.com/)
+- [TelegramDB](https://www.telegramdb.org/search)
+- [Telemetr](https://telemetr.me/all_posts/)
+- [Intel-X Telegram](https://intelx.io/tools?tab=telegram)
+- [Lyzem](https://lyzem.com/)
+- [Kribrum](https://kribrum.io/)
+- Telegram dorks: The search can be carried out both on the indexed part of Telegram itself `site:t.me`, and on external aggregators, for example `site:tgstat.ru` or `site:telemetr.me`
+- [Get Whatsapp profile information by phone number](whatsapp.checkleaked.cc)
+- [EmobileTracker](https://www.emobiletracker.com/trace-process.php)
+- [Pipl](https://pipl.com/)
+- [This Number](https://www.thisnumber.com/uk)
+- [SpyTox](https://www.spytox.com/)
+- [Sync.me](https://sync.me/)
+- [Epieos](https://epieos.com/)
+- [TrueCaller](https://www.truecaller.com/)
+- [Infobel](https://www.infobel.com/en/uk)
+- [Reveal Name](https://www.revealname.com/)
+- [phoneinfoga](https://github.com/sundowndev/phoneinfoga)
+- [TruecallerJS](https://github.com/sumithemmadi/truecallerjs)
+- [TruecallerPY](https://github.com/Te-k/analyst-scripts/blob/master/osint/truecaller.py)
+- [Phone variant search](https://www.no-nonsense-intel.com/phone-variant-search)
+- [Mast signal strength](https://mastdata.com/coverage.aspx)
+- [Coverage map](https://mastdata.com/resources/coverage-map.aspx)
+- [OpenPGP keys](https://keys.openpgp.org/)
+- [Email Reputation](https:///emailrep.io)
+- [Email Dossier](https://centralops.net/co/emaildossier.aspx)
+- [Nixintel 12 tools for email](https://nixintel.info/osint/12-osint-resources-for-e-mail-addresses/)
+- [DiscordHub](https://discordhub.com/user/search)
+- [Discord.id](https://discord.id/)
+- [DiscordBee](https://discordbee.com/)
+- [DiscordServers.com](https://discordservers.com/browse)
+- [unfurl](https://dfir.blog/unfurl/)
+- [Answer Overflow](https://www.answeroverflow.com/search)
+- [Discord API documentation](https://discord.com/developers/docs/intro)
+- [Skypli](https://skypli.com/)
+- [Decoding antisemitism shiny app](https://shiny2.wzb.eu/munnes/decoding/)
+- [Google Social Search](https://www.social-searcher.com/google-social-search/)
+- [Digital Footprint Check](https://www.digitalfootprintcheck.com/)
+- Free Profile Checker https://www.digitalfootprintcheck.com/checks/free-checker.html
+- Spokeo https://www.spokeo.com/email-search
+- Sherlockeye https://sherlockeye.io/
+- Castrick Clues https://castrickclues.com/
+- ThatsThem https://thatsthem.com/reverse-email-lookup
+- Social Searcher https://www.social-searcher.com/
+- Peteyvid https://www.peteyvid.com/
+- Boardreader https://boardreader.com/
+- ExportComments.com https://exportcomments.com/
+- https://hoaxy.osome.iu.edu/
+- https://botometer.osome.iu.edu/
+- https://www.cs.unm.edu/~chavoshi/debot/
+- CommentPicker ID i https://commentpicker.com/youtube-channel-id.php
+- Username and Domain Check https://namechk.com/
+- User Search https://usersearch.org/
+- Whats My Name https://whatsmyname.app/
+- Twitter ID finder https://twiteridfinder.com/
+- TikTok ID finder https://www.codeofaninja.com/tools/find-tiktok-id/
+- CheckUsernames https://checkusernames.com/
+- Whatsmyname https://whatsmyname.app/
+- Namechk https://namechk.com/
+- UserSearch https://usersearch.org/
+- Namevine https://namevine.com/
+- InstantUsername https://instantusername.com/
+- namecheckr https://www.namecheckr.com/
+- Twstalker https://twstalker.com/
+- Wayback Tweets https://waybacktweets.streamlit.app/
+- bird.makeup https://bird.makeup/
+- OneMillionTweetMap https://onemilliontweetmap.com/
+- Followerwonk https://followerwonk.com/
+- Export Data https://www.exportdata.io/
+- Bot Sentinel https://botsentinel.com/
+- GeoSocial footprint http://geosocialfootprint.com/
+- tinfoleak https://tinfoleak.com/
+- ThreadReader https://threadreaderapp.com/
+- Hamilton 2.0 https://securingdemocracy.gmfus.org/hamilton-dashboard/
+- Twitter trails http://twittertrails.com/
+- Botometer https://botometer.osome.iu.edu/
+- [Information Ops Archive](https://www.io-archive.org/)
+- [TweetBeaver](https://tweetbeaver.com/index.php)
+- [Birdhunt](https://birdhunt.co/)
+- [Nitter](https://github.com/zedeus/nitter/)
+- [memory.lol](https://github.com/travisbrown/memory.lol/tree/main)
+- [Farside redirector](https://farside.link/_/twitter.com)
+- [Deleted tweet finder](https://cache.digitaldigging.org/)
+- [Keyworddit](https://www.highervisibility.com/seo/tools/keyworddit/)
+- [SocialGrep](https://socialgrep.com/)
+- [RedditCommentSearch](https://redditcommentsearch.com/)
+- [Better Reddit Search](https://betterredditsearch.web.app/)
+- [Karma Decay](http://karmadecay.com/)
+- ["Old" Reddit](https://old.reddit.com) - get around age blocks, login walls, etc. when browsing Reddit without an account
+- [Backmoji](https://backmoji.myosint.training/)
+- [Flickr Map](https://www.flickr.com/map)
+- [Instagram Explorer](https://www.osintcombine.com/instagram-explorer)
+- [Picuki](https://www.picuki.com/)
+- [Imginn / Imgsed](https://imginn.com/)
+- [Instagram private photo viewer](https://privatephotoviewer.com/)
+- [Mastodon OSINT: A comprehensive introduction](https://www.secjuice.com/mastodon-osint-a-comprehensive-introduction/)
+- [Mastodon API documentation #1](https://docs.joinmastodon.org/api/)
+- [Mastodon API documentation #2](https://docs.joinmastodon.org/client/intro/)
+- [Gravatar check](https://en.gravatar.com/site/check/)
+- [Dangerous Orgs and Individuals](https://theintercept.com/document/2021/10/12/facebook-dangerous-individuals-and-organizations-list-reproduced-snapshot/)
+- [Facebook video downloader](https://fdown.net/)
+- [Extract FB ID](https://randomtools.io/)
+- [UK-OSINT FB sites and links](https://www.uk-osint.net/facebook.html)
+- [sowsearch](https://sowsearch.info/)
+- [Searching private Facebook profiles](https://osintteam.blog/osint-tip-search-private-facebook-profiles-for-valuable-information-43b5b2fe4c62)
+- [TikTok quick search](https://www.osintcombine.com/tiktok-quick-search)
+- [Tiktok targeted OSINT investigations](https://www.secjuice.com/tiktok-osint-part-1-user/)
+- [Twitch following list viewer](https://twitch-tools.rootonline.de/followinglist_viewer.php)
+- [Twitch follower list viewer](https://twitch-tools.rootonline.de/followerlist_viewer.php)
+- [Twitch resolve](https://api.ivr.fi/twitch/resolve/USERNAME-HERE)
+- [Twitch database](https://www.twitchdatabase.com/following)
+- [Search VK by name and birthdate](https://vk.com/people)
+- [Botnadzor (identify bots on VK)](https://botnadzor.org/)
+- [CloudTube](https://tube.mint.lgbt/)
+- [Scribe](https://www.appblit.com/scribe)
+- [Downsub](https://downsub.com/)
+- [MW Metadata](https://mattw.io/youtube-metadata/)
+- [Savesubs](https://savesubs.com/)
+- [YT Data Tools](https://tools.digitalmethods.net/netvizz/youtube/mod_video_info.php)
+- [MW Geofind](https://mattw.io/youtube-geofind/location)
+- [Unlisted Videos](https://unlistedvideos.com/)
+- [Hadzy](https://hadzy.com/)
+- [YT Comment Search](https://smalltubetools.com/)
+- [Anilyzer](https://anilyzer.com/)
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp)
+- [Filmot](https://filmot.com/)
+- [Invidious](https://docs.invidious.io/instances/)
+- [Archived video finder](https://findyoutubevideo.thetechrobo.ca/)
+- [Return Youtube comment username](https://chromewebstore.google.com/detail/return-youtube-comment-us/kamibelompadnaekbellinmgbphoidmj)
+- [AltCensored](https://www.altcensored.com/)
+- [mendel5 alternative frontends](https://github.com/mendel5/alternative-front-ends)
+- [mendel5 alternative frontends PRs](https://github.com/mendel5/alternative-front-ends/pulls)
+- [Farside redirector](https://sr.ht/~benbusby/farside/)
+- https://gpsjam.org/
+- https://orbtwz.users.earthengine.app/view/radarinterferencetracker
+- https://www.osintcombine.com/tools
+- https://3wifi.stascorp.com
+- https://aadinternals.com/osint
+- https://app.binaryedge.io
+- https://app.shadowmap.org
+- https://app.tomba.io
+- https://app.validin.com
+- https://archive.is
+- https://archive.org/web
+- https://avatarapi.com
+- https://bevigil.com
+- https://bgp.he.net
+- https://bgp.tools
+- https://bigdatacloud.com
+- https://buckets.grayhatwarfare.com
+- https://www.xdcc.eu
+- https://ydshieh-kosmos-2.hf.space
+- https://ytcomment.kmcat.uk
+- https://faceagle.com/
+- https://osm-search.bellingcat.com/
+- https://overpass-turbo.eu/
+- https://www.whatiswhere.com/
+- https://mailmeteor.com/email-permutator
+- https://tools.myosint.training
+- https://ohshint.gitbook.io/oh-shint-its-a-blog/osint-web-resources/phone-numbers
+- https://streetcare.tfl.gov.uk/
+- https://picarta.ai
+- https://urlscan.io
+- https://publish.obsidian.md/dukera-gewel/about
+- https://www.osint.uk/content/thinking-outside-the-box-with-public-data
+- https://osint2h22v.substack.com/p/comprehensive-guide-to-analyzing
+- https://osint2h22v.substack.com/p/new-osint-source-discovery-internet
+- https://usersearch.org/updates/mastering-email-enrichment-for-effective-osint-operations
+- https://medium.com/@zmalinich/discord-osint-redux-6c59b7a23b6d
+- https://medium.com/dead-drop/a-more-humint-approach-to-the-darknet-2a72594c7fd3
+- https://publication.osintambition.org/python-for-telegram-osint-automate-telegram-threat-intel-monitoring-bdc21195575c
+- https://medium.com/@ervin.zubic/python-for-discord-osint-automate-discord-threat-monitoring-e1318f5870d6
+- https://osint4fun.medium.com/unmasking-cybercriminals-with-whois-the-ultimate-guide-for-cyber-sleuths-41ca53801d19
+- https://medium.com/@thecyberhuntress/understanding-the-disarm-framework-for-digital-investigations-a2a6b966d94c
+- https://osintteam.blog/analyze-any-x-twitter-profile-for-hidden-insights-using-my-f4a193c05e1d
+- https://espysys.com/blog/osint-fake-account-detection/
+- https://medium.com/@uri.boros445/why-osint-is-the-secret-weapon-for-major-event-security-4da2b25ba629
+- https://medium.com/@uri.boros445/the-future-of-web-scraping-trends-and-predictions-for-2024-and-beyond-acbac99c0efa
+- https://medium.com/@kryptologyst/unveiling-the-true-identity-on-telegram-a-closer-look-at-de-anonymization-techniques-5df443b2fc2c
+- https://hatless1der.com/a-tremendously-valuable-osint-tip-for-pinterest-yes-seriously-pinterest/
+- https://seintpl.github.io/NAMINT/
+- https://seintpl.github.io/AmIReal/
+- https://seintpl.github.io/ytxtractor/
+- https://seintpl.github.io/imagstodon/
+- https://hoaxy.osome.iu.edu/
+- https://chromewebstore.google.com/detail/fake-news-debunker-by-inv/mhccpoafgdgbhnjfhkcmgknndkeenfhe
+- https://osinttools.io/
+- https://github.com/RetrO-M/Hawker
+- https://awseye.com/
+- https://www.bullshithunting.com/p/a-free-osint-lesson-sometimes-its
+- https://huggingface.co/spaces/avans06/Image_Face_Upscale_Restoration-GFPGAN-RestoreFormer-CodeFormer-GPEN
+- https://publish.obsidian.md/dukera-gewel/about
+- https://github.com/notjuliet/awesome-bluesky
+- https://telegra.ph/How-to-find-the-owner-and-administrator-of-a-Telegram-channel-11-02
+- https://gralhix.com/2023/05/31/the-hidden-potential-of-public-twitter-lists/
+- https://www.osint.uk/content/the-importance-of-osint-investigative-strategy
+- https://www.osint.uk/content/thinking-outside-the-box-with-public-data
+- https://www.osint.uk/content/using-covert-research-accounts-in-osint-investigations
+- https://www.osint.uk/content/from-gait-to-gaze-advanced-facial-recognition-and-biometric-tools
+- https://bsky.bad-example.com/consuming-the-firehose-cheaply/
+- https://joelgustafson.com/posts/2024-11-12/vizualizing-13-million-bluesky-users
+- https://blog.sociallinks.io/osint-tips-5-ways-to-deanonymize-users-on-telegram/
+- https://blog.sociallinks.io/osint-tips-investigating-closed-profiles/
+- https://blog.sociallinks.io/center-of-excellence-column-dna-analysis-in-osint/
+- https://blog.sociallinks.io/osint-intelligence-cycles/
+- https://blog.sociallinks.io/center-of-excellence-column-ip-address-analysis-in-osint-investigations/
+- https://blog.sociallinks.io/center-of-excellence-column-stepping-up-perimeter-surveillance-with-osint/
+- https://blog.sociallinks.io/center-of-excellence-column-osint-investigations-on-gaming-platforms/
+- https://lenso.ai/en
+- http://map.orhyginal.fr/
+- https://bashinho.de/2024/10/10/was-verraten-ssl-zertifikate/
+- https://liferaftlabs.com/blog/5-things-every-analyst-should-know-about-gab
+- https://www.hotsheet.com/inoitsu/
+- https://cybdetective.com/webarchiveviewer/
+- https://perma.cc/
+- https://www.forensicdots.de/
+- https://tools.myosint.training/
+- http://rootabout.com/
+- https://www.searchwhisperer.ai/
+- https://thehiveindex.com/
+- https://www.osintme.com/index.php/2023/09/30/resources-for-facial-recognition-identification-reverse-face-search/
+- https://bashinho.de/2024/11/14/alle-ip-adressen-eines-webservers-herausfinden/
+- https://wiki.digitalmethods.net/Dmi/ToolDatabase
+- https://hackcheck.io/
+- https://faceagle.com/
+- https://loseprivacy.net/
+- https://subdomainradar.io/
+- https://castrickclues.com/
+- https://epic-lookup.com/
+- https://feat.onrender.com/
+- https://exportgram.net/
+- https://facebook.digitaldigging.org/
+- https://www.predictasearch.com/
+- https://cylect.io/
+- https://whatsapp.checkleaked.cc/
+- http://www.watchframebyframe.com/
+- https://twitter.lolarchiver.com/
+- https://cache.digitaldigging.org/
+- https://betaface.com/demo.html
+- https://ihsoyct.github.io/index.html
+- https://osint.rocks/
+- https://cipher387.github.io/hashtags_and_keywords_social_media_quick_search/
+- https://cybdetective.com/quickcacheandarhivesearch.html
+- https://dataminer.io/
+- https://web.archive.org/collection-search/telegram/
+- https://github.com/travisbrown/memory.lol/
+- https://www.telemetryapp.io/
+- https://simplex.chat/
+- https://hatless1der.com/threads-net-is-hiding-some-osint-secrets-you-definitely-need-to-know/
+- https://www.bullshithunting.com/p/a-free-osint-lesson-using-video-games
+- https://soxoj.substack.com/p/adana-bellingcat-hackathon-project
+- https://www.osintcombine.com/post/navigating-open-source-collection
+- https://digitalinvestigations.substack.com/p/what-the-rollout-of-google-analytics
+- https://www.osintcombine.com/post/pulling-threads-an-osint-guide
+- https://soxoj.substack.com/p/book-fravia-the-art-of-searching
+- https://osintteam.blog/all-source-intelligence-from-osint-to-artificial-intelligence-03dd684963c9
+- https://cybdetective.substack.com/p/7-2024-sensitive-data-dorks-whatsapp
+- https://builtwith.com
+- https://castrickclues.com
+- https://certificatedetails.com
+- https://chaos.projectdiscovery.io
+- https://columbus.elmasy.com
+- https://completedns.com/dns-history
+- https://crt.sh
+- https://defastra.com
+- https://dnsdumpster.com
+- https://dnslytics.com
+- https://epieos.com
+- https://facecheck.id
+- https://fullhunt.io
+- https://geospy.ai
+- https://gps-coordinates.org/latitude-and-longitude.php
+- https://grep.app
+- https://hackertarget.com/reverse-analytics-search
+- https://haveibeenpwned.com
+- https://hunter.io
+- https://ipinfo.io
+- https://iplocation.net
+- https://keyserver.ubuntu.com
+- https://labs.tib.eu/geoestimation
+- https://leakix.net
+- https://netlas.io
+- https://networksdb.io
+- https://newspapermap.com
+- https://onyphe.io
+- https://openbuckets.io
+- https://osint.sh
+- https://osm-search.bellingcat.com
+- https://otx.alienvault.com
+- https://pastebin.com
+- https://phonebook.cz
+- https://picarta.ai
+- https://pimeyes.com
+- https://predictasearch.com
+- https://psbdmp.ws
+- https://saucenao.com
+- https://search.censys.io
+- https://searchcode.com
+- https://securitytrails.com
+- https://spyonweb.com
+- https://sslmate.com
+- https://tineye.com
+- https://tls.bufferover.run
+- https://viewdns.info
+- https://viz.greynoise.io
+- https://whois.domaintools.com
+- https://www.expireddomains.net
+- https://www.handelsregister.de
+- https://www.iplocation.net/ip-lookup
+- https://www.locatefamily.com
+- https://www.northdata.de
+- https://www.onyphe.io
+- https://www.rask.ai
+- https://www.robtex.com
+- https://www.skymem.info
+- https://www.smappen.com/app
+- https://www.subdomain.center
+- https://www.unternehmensregister.de
+- https://www.whoxy.com
+- https://netlas.medium.com/using-dns-history-in-cybersecurity-fd5a53ea300f
+- https://www.osintteam.com/osint-phone-numbers-like-a-pro-best-tools-and-methods-revealed/
+- https://osintteam.blog/how-to-find-monitor-vital-whatsapp-groups-in-war-zones-4cf2df8f274c
+- https://theosintguide.com/2024/09/21/gold-mine-for-uncovering-hidden-assets-in-uk-remains-unnoticed/
+- https://osintteam.blog/the-art-of-invisibility-mastering-osint-evasion-techniques-9ada523a5ad9
+- https://search.libraryofleaks.org/datasets
+- https://internect.info/
+- https://docs.bsky.app/
+- https://osintteam.blog/osint-in-counterterrorism-and-national-security-6ff53eb43164
+- https://gijn.org/resource/tipsheet/tipsheet-latest-tools-investigating-with-telegram/
+- https://www.dutchosintguy.com/post/osint-emotions-under-the-mircoscope
+- https://hatless1der.com/osint-quick-tips-that-cashapp-qr-code-on-the-web-might-actually-be-hiding-a-profile-photo/
+- https://www.bellingcat.com/resources/2023/09/07/measuring-up-how-to-calculate-the-size-of-objects-in-open-source-material/
+- https://publication.osintambition.org/when-you-need-search-by-nickname-in-public-ip-addresses-search-engines-shodan-netlas-fofa-etc-59d92af047cc
+- https://soxoj.substack.com/p/getting-an-instagram-profile-by-phone
+- https://goldenowl.medium.com/osint-techniques-for-identifying-and-exposing-online-anonymity-b507d647fbc7
+- https://osintteam.blog/mastering-the-puzzle-of-international-phone-numbers-9f746e85b0dd
+- https://nixintel.info/osint/how-to-find-timestamps-for-verification/
+- https://www.sans.org/presentations/the-puzzle-palace-model-in-osint-analytic-mindset-navigating-the-unknown-with-critical-thinking-and-creativity/
+- https://www.sans.org/presentations/tips-and-tricks-for-digital-dumpster-diving/
+- https://osintteam.blog/gvision-geolocation-imagery-analysis-d6db963444f7
+- https://theintercept.com/2023/12/16/hacked-datasets-verification/
+- https://techjournalism.medium.com/how-to-verify-leak-data-3b0c8d8b764a
+- https://www.bullshithunting.com/p/a-free-osint-lesson-google-scholar
+- https://www.authentic8.com/blog/osint-gathering-reddit
+- https://www.osintteam.com/complete-domain-name-research-framework-thinking-beyond-osint-tools/
+- http://lenso.ai
+- https://wcedmisten.fyi/post/how-to-query-osm/
+- https://www.youtube.com/watch?v=efSn5HfHt7A
+- https://www.youtube.com/watch?v=Py7V7QG5ptM
+- https://www.youtube.com/watch?v=R0YCbHwCuVM
+- https://www.youtube.com/watch?v=yrOOdq25wMw
+- https://www.youtube.com/watch?v=eLL6BPKvwlg
+- https://www.youtube.com/watch?v=qkItelFGblw
+- https://www.youtube.com/watch?v=bIAdx3CAjtM
+- https://www.youtube.com/watch?v=UeI7wEdLPn8
+- https://www.youtube.com/watch?v=lRiDa8yWB6w
+- https://www.youtube.com/watch?v=E1Ye0loKO3g
+- https://www.youtube.com/watch?v=HEplzQbVXS0
+- https://www.youtube.com/watch?v=wxz671oYG28
+- https://www.youtube.com/watch?v=AMhY0Dt9sY0
+- https://www.youtube.com/watch?v=EY7r__1swoY
+- https://www.youtube.com/watch?v=mveBDU3cidA
+- https://www.youtube.com/watch?v=vTiM1_SvVGU
+- https://www.youtube.com/watch?v=7lCd_fTa-Zo
+- https://www.youtube.com/watch?v=IYSX1D4aiG0
+- https://www.youtube.com/watch?v=8JuaJOt1pzI
+- https://www.youtube.com/watch?v=zK6c6jojVOw
+- https://www.youtube.com/watch?v=-toypSm3L7w
+- https://www.youtube.com/watch?v=UBZBL65Dv1w
+- https://www.youtube.com/watch?v=v06Z9a6f6hA
+- https://www.youtube.com/watch?v=SMGEhFXURzY
+- https://www.youtube.com/watch?v=rE4mORq9T5s
+- https://www.youtube.com/watch?v=eEOkEqRmNO4
+- https://www.allaboutbirds.org/news/how-to-recognize-woodpeckers-by-their-drumming-sounds/
+- https://www.osintdojo.com//diagrams/main
+- https://www.youtube.com/watch?v=ksbFhXdF2EI
+- https://www.youtube.com/watch?v=TK3A510jArc
+- https://osintteam.blog/urls-osint-bf5c9b087455
+- https://publication.osintambition.org/when-you-need-search-by-nickname-in-public-ip-addresses-search-engines-shodan-netlas-fofa-etc-59d92af047cc
+- https://www.youtube.com/watch?v=FYlJ7kG2D2o
+- https://blog.sociallinks.io/osint-investigations-back-to-basics/
+- https://blog.sociallinks.io/center-of-excellence-column-investigating-fake-profiles-with-osint/
+- https://cybdetective.substack.com/p/3-2024-osint-tools-cheatsheets
+- https://osintteam.blog/the-darknet-an-unconventional-source-of-cai-359201292f3d
+- https://blog.sociallinks.io/what-is-osint-open-source-intelligence-2024/
+- https://www.osintcombine.com/post/2025-the-changing-landscape-of-social-media-and-technology
+- https://media.ccc.de/v/dg-111
+- https://til.simonwillison.net/twitter/collecting-replies
+- https://osint2h22v.substack.com/p/searching-names-and-selectors-in
+- https://til.simonwillison.net/tiktok/download-all-videos
+- https://www.justsecurity.org/108314/atrocity-prevention-open-source-local-knowledge/
+- https://espysys.com/blog/shamsud-din-jabbar-osint-profiling/
+- https://publication.osintambition.org/osint-persistent-threat-monitoring-with-google-programmable-search-engines-959a141831c8
+- https://www.osintfoundation.com/osint/Standards.asp
+- https://www.osintteam.com/investigating-economic-crime-like-a-pro-tools-tradecraft-and-methods-for-osint-analysts/
+- https://www.osintteam.com/unmask-the-scam-osint-secrets-to-catch-phishing-emails-like-a-pro/
+- https://tech.marksblogg.com/petabytes-of-website-data-spark-emr.html
+- https://gijn.org/stories/tracking-shell-companies-secret-owners/
+- https://soup.agnescameron.info/2025/01/10/satellite.html
+- https://www.404media.co/researcher-turns-insecure-license-plate-cameras-into-open-source-surveillance-tool/
+- https://www.blockint.nl/the-osint-library/
+- https://archive.is/2019.01.23-205534/https://hunch.ly/osint-articles/osint-article-how-to-blow-your-online-cover
+- https://researchworks.oclc.org/archivegrid/
+- https://en.wikipedia.org/wiki/Wikipedia:List_of_online_newspaper_archives
+- https://reversepp.com
+- https://www.treeguideuk.co.uk/mini-guides/bark/
+- https://huggingface.co/geolocal/StreetCLIP
+- https://bellingcat-ee.projects.earthengine.app/view/multispectral-satellite-imagery-explorer
+- https://www.bellingcat.com/resources/2025/01/10/satellite-imagery-bands-guide/
+- https://www.digitaldigging.org/p/introducing-visualorigins-detector
+- https://blog.redteamguides.com/p/osint-methods-for-image-investigations
+- https://www.youtube.com/watch?v=y2ArBWqDxtY
+- https://www.youtube.com/playlist?list=PLJDlzE_hIXB6i-m68deKOkSbZNoJ9rj4X
+- https://www.youtube.com/watch?v=yYjzfR7-R0Q
+- https://birdnet.cornell.edu/
+- https://picarta.ai/
+- https://map-making.app/
+- https://www.reddit.com/r/hoodmap/
+- https://www.digitaldigging.org/p/search-google-maps-with-the-help
+- https://www.sv.c-rex.uio.no/RTVMapTool/
+- https://telepathydb.com/
+- https://rx.skywavelinux.com/
+- https://www.osintcombine.com/post/investigating-email-addresses-with-osint
+- https://socialdata.tools/
+- https://xtools.wmcloud.org/
+- https://publication.osintambition.org/behind-the-steps-revealing-digital-identity-through-osint-and-socmint-unraveling-the-7735033b867d
+- https://en.wikipedia.org/wiki/List_of_Web_archiving_initiatives
+- https://en.wikipedia.org/wiki/Wikipedia:List_of_web_archives_on_Wikipedia
+- https://ghostarchive.org/
+- https://whoisfreaks.com/
+- https://kriztalz.sh/favicon-hash/
+- https://www.osintme.com/index.php/2025/01/20/the-importance-of-favicons-in-website-osint-research/
+- https://www.osint.uk/content/chaos-to-clarity-probabilistic-linking-in-osint
+- https://www.usni.org/magazines/proceedings/2025/january/transparency-trap-risks-deception-age-osint
+- Building 3D models of 2D photos can be useful for geolocation - here's how to do this using fSpy + Blender: https://whatmakeart.com/3d-modeling/blender/place-3d-model-in-2d-photo-blender-fspy/
+- https://kieranhealy.org/blog/archives/2013/06/09/using-metadata-to-find-paul-revere/
+- https://media.ccc.de/v/mch2022-286-intro-to-osint-and-geolocation
+- https://media.ccc.de/v/34c3-9070-financial_surveillance
+- https://media.ccc.de/v/Camp2019-10350-mapping_doomsday
+- https://media.ccc.de/v/32c3-7340-collect_it_all_open_source_intelligence_osint_for_everyone
+- https://media.ccc.de/v/2023-318-yarn-needels-reverse-engineering-and-osint-#t=30
+- https://media.ccc.de/v/2024-382-unlocking-the-power-of-osint
+- https://www.tandfonline.com/doi/full/10.1080/02684527.2025.2468051
+- https://biostatisticien.eu/www.searchlores.org/indexo.htm
+- https://news.ycombinator.com/item?id=42780816
+- https://programminghistorian.org/en/lessons/simulating-historical-communication-networks-python
+- https://programminghistorian.org/en/lessons/text-mining-youtube-comments
+- https://programminghistorian.org/en/lessons/facial-recognition-ai-python
+- https://programminghistorian.org/en/lessons/understanding-creating-word-embeddings
+- https://programminghistorian.org/en/lessons/transcribing-handwritten-text-with-python-and-azure
+- https://programminghistorian.org/en/lessons/corpus-analysis-with-spacy
+- https://programminghistorian.org/en/lessons/clustering-visualizing-word-embeddings
+- https://programminghistorian.org/en/lessons/image-classification-neural-networks
+- https://programminghistorian.org/en/lessons/clustering-with-scikit-learn-in-python
+- https://programminghistorian.org/en/lessons/detecting-text-reuse-with-passim
+- https://programminghistorian.org/en/lessons/common-similarity-measures
+- https://programminghistorian.org/en/lessons/analyzing-documents-with-tfidf
+- https://programminghistorian.org/en/lessons/temporal-network-analysis-with-r
+- https://programminghistorian.org/en/lessons/introduction-to-stylometry-with-python
+- https://programminghistorian.org/en/lessons/dealing-with-big-data-and-network-analysis-using-neo4j
+- https://programminghistorian.org/en/lessons/correspondence-analysis-in-R
+- https://programminghistorian.org/en/lessons/exploring-and-analyzing-network-data-with-python
+- https://programminghistorian.org/en/lessons/creating-network-diagrams-from-historical-sources
+- https://programminghistorian.org/en/lessons/naive-bayesian
+- https://programminghistorian.org/en/lessons/topic-modeling-and-mallet
+- https://tech.marksblogg.com/geodeep-maxar-ai-detection.html
+- [Awseye](https://awseye.com/) - Shodan for AWS
+- Capture network traffic from Google Chrome or Microsoft Edge without Devtools: `chrome://net-export`
+- Cashapp, Venmo and Zelle have API endpoints that will return a name and photo for a submitted number
+- Unique choice of language and uncommon phrases are useful for de-anonymisation and de-pseudonymisation
+- Breachdirectory
+- Xresolver - pull an IP from an XBOX username
+- Infostealer logs for OSINT - free source Telegram
+- [Reproducing Hacker News writing style fingerprinting](https://antirez.com/news/150)
+- https://techcrunch.com/2025/04/17/the-latest-viral-chatgpt-trend-is-doing-reverse-location-search-from-photos/
+- https://www.jeffgeerling.com/blog/2025/its-easier-ever-de-censor-videos
+- https://www.judyrecords.com
+- https://osintleak.com
+- https://picarta.ai/ - AI photo geolocation
+- https://faceseek.online/ - facial recognition
+- https://intelbase.is/ - selector enrichment
+- https://search.profiler.me/ - selector enrichment
+- https://osintportal.com/ - selector enrichment
+- https://leakradar.io/ - data breach search engine
+- https://open-search.aleph-networks.eu/ - data breach search engine
+- https://youtube-tools.lolarchiver.com/ - Get comment history of any Youtube user
+- https://www.kaggle.com/datasets/samanthuel/twitter3
+- https://www.kaggle.com/datasets/johntukey/clubhouse-dataset/data?select=Clubhouse_Dataset_v6.db
+- https://snap.stanford.edu/data/index.html
