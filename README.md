@@ -600,14 +600,14 @@
 - https://www.cs.unm.edu/~chavoshi/debot/
 - CommentPicker ID i https://commentpicker.com/youtube-channel-id.php
 - Username and Domain Check https://namechk.com/
-- User Search https://usersearch.org/
+- User Search https://usersearch.com/
 - Whats My Name https://whatsmyname.app/
 - Twitter ID finder https://twiteridfinder.com/
 - TikTok ID finder https://www.codeofaninja.com/tools/find-tiktok-id/
 - CheckUsernames https://checkusernames.com/
 - Whatsmyname https://whatsmyname.app/
 - Namechk https://namechk.com/
-- UserSearch https://usersearch.org/
+- UserSearch https://usersearch.com/
 - Namevine https://namevine.com/
 - InstantUsername https://instantusername.com/
 - namecheckr https://www.namecheckr.com/
